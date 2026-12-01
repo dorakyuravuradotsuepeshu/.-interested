@@ -10,7 +10,9 @@
 🗝️ ִ  ᭕ information (🕯️)
 
 ✦ .୨୧ INFP-T . INFJ ( Depending on the situation )
+
 ✦ .୨୧ Vlad . Alexandru ꒰ they them ⋆𓂃 November 12
+
 ⟡ ᴀʀᴏᴀᴄᴇ . ɢᴇɴᴅᴇʀғʟᴜɪᴅ . ǫᴘʀ . ᴘʟ✦. ⊹
 
 ✦ .୨୧ My Discord :  mralexandru.themediator 
