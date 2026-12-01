@@ -8,6 +8,7 @@
 <img width="2048" height="500" alt="11508" src="https://github.com/user-attachments/assets/e65e96fb-6e0a-41bb-9fef-cc9777c42f1b" />
 
 🗝️ ִ  ᭕ information (🕯️)
+
 ✦ .୨୧ INFP-T . INFJ ( Depending on the situation )
 ✦ .୨୧ Vlad . Alexandru ꒰ they them ⋆𓂃 November 12
 ⟡ ᴀʀᴏᴀᴄᴇ . ɢᴇɴᴅᴇʀғʟᴜɪᴅ . ǫᴘʀ . ᴘʟ✦. ⊹
