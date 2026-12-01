@@ -10,9 +10,17 @@
 🗝️ ִ  ᭕ information (🕯️)
 ✦ .୨୧ INFP-T . INFJ ( Depending on the situation )
 ✦ .୨୧ Vlad . Alexandru ꒰ they them ⋆𓂃 November 12
+⟡ ᴀʀᴏᴀᴄᴇ . ɢᴇɴᴅᴇʀғʟᴜɪᴅ . ǫᴘʀ . ᴘʟ✦. ⊹
+
+✦ .୨୧ My Discord :  mralexandru.themediator 
+
+( Feel free to chat if you want, but I think only in the afternoons or evenings from Monday to Friday. And mostly, people play games more on weekends, so just saying hello or chatting is fine! ^_^ )
 
 「ポントスとサルバドールに完全に夢中です！」 
 
 「私は年配の男性キャラクターのほとんどが好きですが、特にサルバドールとポントスが好きです。」
+
+<img width="200" height="200" alt="11000" src="https://github.com/user-attachments/assets/92c3c5a9-2c4e-4b30-b9db-7558bf169fed" />
+
 
 
