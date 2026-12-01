@@ -3,6 +3,16 @@
 
 <img width="600" height="338" alt="11043" src="https://github.com/user-attachments/assets/a553748b-f912-466b-917e-6a9d4d4dbde0" />
 
-<img width="1120" height="1057" alt="11292" src="https://github.com/user-attachments/assets/e9122e68-7e52-44ce-b552-24488df4f600" />
+「今回だけだよ。本当はそうしたいんだけど、君を甘やかしすぎちゃいけないからね。」 
+
+<img width="2048" height="500" alt="11508" src="https://github.com/user-attachments/assets/e65e96fb-6e0a-41bb-9fef-cc9777c42f1b" />
+
+🗝️ ִ  ᭕ information (🕯️)
+✦ .୨୧ INFP-T . INFJ ( Depending on the situation )
+✦ .୨୧ Vlad . Alexandru ꒰ they them ⋆𓂃 November 12
+
+「ポントスとサルバドールに完全に夢中です！」 
+
+「私は年配の男性キャラクターのほとんどが好きですが、特にサルバドールとポントスが好きです。」
 
 
