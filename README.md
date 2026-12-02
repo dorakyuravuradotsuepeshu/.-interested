@@ -17,7 +17,7 @@
 
 ✦ .୨୧ My Discord :  mralexandru.themediator 
 
-( Feel free to chat if you want, but I think only in the afternoons or evenings from Monday to Friday. And mostly, people play games more on weekends, so just saying hello or chatting is fine! ^_^ )
+( Feel free to chat if you want, but I think only in the afternoons or evenings from Monday to Friday. And mostly, play games more on weekends, so just saying hello or chatting is fine! ^_^ )
 
 「ポントスとサルバドールに完全に夢中です！」 
 
