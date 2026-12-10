@@ -90,7 +90,7 @@
 
 ✦ .୨୧ My Discord :  mralexandru.themediator 
 
-> ⟢﹒ : Feel free to add me on Discord if you’d like to connect or are looking for someone to chat with—I’m open to it! I’d prefer to interact with people aged 10+ or fellow teenagers; I’m not very comfortable talking to adults, and if you’re older than me, I tend to be overly reserved or hesitant. If I don’t reply, it’s likely because I’m in class, busy, or taking some personal time (this usually happens from the afternoon into the evening). It’s easiest if you’re in an Asian time zone; if you’re in the Americas, Europe, or elsewhere, it might be a bit more complicated to coordinate. Otherwise, feel free to chat—just plpleaseon’t be rude, act poorly, or talk about others behind their backs
+> ⟢﹒ : Feel free to add me on Discord if you’d like to connect or are looking for someone to chat with—I’m open to it! I’d prefer to interact with people aged 10+ or fellow teenagers; I’m not very comfortable talking to adults, and if you’re older than me, I tend to be overly reserved or hesitant. If I don’t reply, it’s likely because I’m in class, busy, or taking some personal time (this usually happens from the morning into the evening). It’s easiest if you’re in an Asian time zone; if you’re in the Americas, Europe, or elsewhere, it might be a bit more complicated to coordinate. Otherwise, feel free to chat—just plpleaseon’t be rude, act poorly, or talk about others behind their backs
 
 <img width="256" height="256" alt="11778" src="https://github.com/user-attachments/assets/19e39a9c-40b0-41f9-8c9e-54536e0a19fb" />
 
